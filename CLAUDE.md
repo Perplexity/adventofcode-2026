@@ -58,6 +58,7 @@ inputs/
 ## Commands
 
 - `cargo run --release` runs every day. Always use `--release` when looking at timings; debug builds are not representative.
+- Builds target the CPU they are compiled on (`target-cpu=native` in `.cargo/config.toml`), so the compiler can use every instruction set this machine has. A binary built here may not run on an older CPU.
 - `cargo test` runs the tests. Put each day's example input and expected answers in a `#[cfg(test)]` module in that day's file.
 
 ## Rules
